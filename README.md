@@ -1,10 +1,18 @@
-## Ramiz Huseynov
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="Ramiz Huseynov. Data analyst: econometrics and industrial engineering" width="100%">
+</picture>
 
-Data analyst focused on econometrics and industrial engineering. I graduated from Vilnius Gediminas Technical University (VILNIUS TECH) in 2026 with a master's thesis on how innovation, R&D and high-tech manufacturing relate to economic growth across 37 OECD countries, which I presented at the 29th Conference for Lithuanian Junior Researchers.
+I graduated from Vilnius Gediminas Technical University (VILNIUS TECH) in 2026 with a master's thesis on how innovation, R&D and high-tech manufacturing relate to economic growth across 37 OECD countries, which I presented at the 29th Conference for Lithuanian Junior Researchers.
 
 Most of my work is in Python and EViews: cleaning panel data, estimating models, and turning the results into charts and small tools that other people can use.
 
-### Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-projects-light.svg">
+  <img src="assets/h-projects-light.svg" alt="Projects" width="210">
+</picture>
 
 <table>
 <tr>
@@ -39,6 +47,10 @@ Single-file research website with a real-time WebGL black hole and an interactiv
 
 Also: [Complex Graph Visualizations](https://github.com/RasimovStern/Complex-Graph-Visualizations-Manim), animated harmonic functions made with Manim and LaTeX.
 
-### Tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-tools-light.svg">
+  <img src="assets/h-tools-light.svg" alt="Tools" width="210">
+</picture>
 
 Python (pandas, NumPy, linearmodels, matplotlib), EViews, Excel, Manim, trimesh, TypeScript and React, Git.
