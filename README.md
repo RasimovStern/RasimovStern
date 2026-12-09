@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="Ramiz Huseynov. Data analyst: econometrics and industrial engineering" width="100%">
+  <img src="assets/banner-light.svg" alt="Ramiz Huseynov. Data analyst: Econometrics and Industrial Engineering" width="100%">
 </picture>
 
 I graduated from Vilnius Gediminas Technical University (VILNIUS TECH) in 2026 with a master's thesis on how innovation, R&D and high-tech manufacturing relate to economic growth across 37 OECD countries, which I presented at the 29th Conference for Lithuanian Junior Researchers.
