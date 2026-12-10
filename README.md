@@ -20,13 +20,13 @@ Most of my work is in Python and EViews: cleaning panel data, estimating models,
 <a href="https://github.com/RasimovStern/Oecd-Innovation-Growth"><b>OECD Innovation and Growth</b></a><br>
 Fixed-effects panel model of GDP per capita in 37 OECD countries, 2010–2021. My thesis analysis rebuilt in Python; it matches the original EViews estimates to within 0.1%.<br>
 <sub>Python, pandas, linearmodels, matplotlib</sub><br><br>
-<a href="https://github.com/RasimovStern/Oecd-Innovation-Growth"><img src="https://github.com/RasimovStern/Oecd-Innovation-Growth/raw/main/results/figures/high_Germany.png" width="100%" alt="Actual vs fitted GDP per capita, Germany"></a>
+<a href="https://github.com/RasimovStern/Oecd-Innovation-Growth"><img src="assets/projects/oecd.gif" width="100%" alt="Actual vs fitted GDP per capita drawn year by year for Germany, Korea and Sweden"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/RasimovStern/Political-Consultancy-Platform"><b>Political Consultancy Platform</b></a><br>
 Poll publishing site for a political consultancy in Mexico. Reads raw interview files, applies survey weights and charts each question next to its methodology.<br>
 <sub>TypeScript, React, recharts</sub><br><br>
-<a href="https://github.com/RasimovStern/Political-Consultancy-Platform"><img src="https://github.com/RasimovStern/Political-Consultancy-Platform/raw/main/docs/screenshots/chart.png" width="100%" alt="Party preference chart with the poll's methodology"></a>
+<a href="https://github.com/RasimovStern/Political-Consultancy-Platform"><img src="assets/projects/political.gif" width="100%" alt="Walkthrough of the poll site: home page, poll archive and a poll's charts"></a>
 </td>
 </tr>
 <tr>
@@ -34,13 +34,13 @@ Poll publishing site for a political consultancy in Mexico. Reads raw interview 
 <a href="https://github.com/RasimovStern/Smart-Drill-Pipe-3d"><b>Smart Drill Pipe 3D</b></a><br>
 Parametric model of a drill pipe with sensors, wiring channels and a threaded pin. Exports an STL for CAD and simulates pressure, temperature and vibration readings.<br>
 <sub>Python, trimesh, NumPy</sub><br><br>
-<a href="https://github.com/RasimovStern/Smart-Drill-Pipe-3d"><img src="https://github.com/RasimovStern/Smart-Drill-Pipe-3d/raw/main/assets/preview.png" width="100%" alt="3D drill pipe preview"></a>
+<a href="https://github.com/RasimovStern/Smart-Drill-Pipe-3d"><img src="assets/projects/drill.gif" width="100%" alt="The drill pipe's sensor ring rotating in 3D"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/RasimovStern/AzSec-Website-Redesign"><b>AzSec Website Redesign</b></a><br>
 Single-file research website with a real-time WebGL black hole and an interactive glossary. <a href="https://rasimovstern.github.io/AzSec-Website-Redesign/">Live site</a>.<br>
 <sub>WebGL, JavaScript, HTML/CSS</sub><br><br>
-<a href="https://github.com/RasimovStern/AzSec-Website-Redesign"><img src="https://github.com/RasimovStern/AzSec-Website-Redesign/raw/main/docs/screenshots/02-hero.png" width="100%" alt="AzSec website with the black hole"></a>
+<a href="https://github.com/RasimovStern/AzSec-Website-Redesign"><img src="assets/projects/azsec.gif" width="100%" alt="The AzSec site's WebGL black hole, from the start screen to the home page"></a>
 </td>
 </tr>
 </table>
